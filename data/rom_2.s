@@ -1,4 +1,4 @@
-    .section .rodata
+    .section .data
 #include "constants/areas.h"
 #include "constants/fields.h"
 #include "constants/species.h"
@@ -13,38 +13,6 @@
 	.include "asm/macros.inc"
 
 .align 2
-
-gIntrTableTemplate:: @ 0x086A4AA0
-	.4byte SerialIntr
-	.4byte Timer3Intr
-	.4byte VBlankIntr
-	.4byte IntrDummy
-	.4byte VCountIntr
-	.4byte IntrDummy
-	.4byte IntrDummy
-	.4byte IntrDummy
-	.4byte IntrDummy
-	.4byte IntrDummy
-	.4byte IntrDummy
-	.4byte IntrDummy
-	.4byte IntrDummy
-	.4byte IntrDummy
-
-gMainFuncs:: @ 0x086A4AD8
-	.4byte IntroMain
-	.4byte TitlescreenMain
-	.4byte PinballGameMain
-	.4byte IdlePinballGameMain
-	.4byte Options_Main
-	.4byte PokedexMain
-	.4byte Main_09BC
-	.4byte EReaderMain
-	.4byte HighScoresMain
-	.4byte IdleHighScoresMain
-	.4byte FieldSelectMain
-	.4byte BonusFieldSelectMain
-
-.include "data/rumble_patterns.inc"
 
 gBonusFieldSelectSpriteSets:: @ 0x086A4C80
 	.4byte gBonusFieldSelectBackgroundDimSpriteSet
