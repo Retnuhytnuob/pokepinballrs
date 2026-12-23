@@ -9,28 +9,6 @@
 #include "gba/oam_types.h"
 	.include "asm/macros.inc"
 
-.include "data/areas/area_array.inc"
-
-.include "data/pokemon/mon_locations.inc"
-
-.include "data/sine_table.inc"
-
-.include "data/graphics/empty_oam_data_block.inc"
-
-gGbPlayerPalettes:: @ 0x08058058
-	@ This one is weird because some of the colors set the unused bit, so we can't do a matching conversion
-	@ from a JASC palette format. Naming it with a ".bin" suffix to prevent `make clean` from deleting it.
-	.incbin "graphics/gb_player/gb_player.gbapal.bin"
-
-gGbPlayerGfx:: @ 0x08058248
-	.incbin "graphics/gb_player/gb_player.8bpp"
-
-gGbPlayerTilemap:: @ 0x0805C248
-	.incbin "graphics/gb_player/gb_player_tilemap.bin"
-
-Sio32ConnectionData:: @ 0x0805C748
-	.ascii "NINTENDO"
-
 .include "data/field_select/bonus_field_select_functions.inc"
 
 .include "data/ereader/ereader_functions.inc"

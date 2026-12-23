@@ -120,6 +120,8 @@ SECTIONS
 
     .rodata :
     {
+        . = ALIGN(4); src/_data.o(.rodata)
+        . = ALIGN(2); data/gb_player/gb_player.o(.rodata)
         . = ALIGN(4); data/rom_1.o(.rodata)
         . = ALIGN(4); src/m4a_tables.o(.rodata);
         . = ALIGN(4); data/sound_data.o(.rodata)
