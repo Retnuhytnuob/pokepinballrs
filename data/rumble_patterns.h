@@ -1,19 +1,19 @@
 
-CONST_DATA s32 gRumblePattern0[] =  {2, 1, -1};   //pattern 0
-CONST_DATA s32 gRumblePattern1[] =  {2, 0, -1};   //pattern 1
-CONST_DATA s32 gRumblePattern2[] =  {2, 2, 1, -1}; //pattern 2
-CONST_DATA s32 gRumblePattern3[] =  {2, 2, 0, -1}; //pattern 3
-CONST_DATA s32 gRumblePattern4[] =  {2, 1, -21, 2, -1}; //pattern 4
-CONST_DATA s32 gRumblePattern5[] =  {2, 2, 1, 0, -11, 4, -1}; //pattern 5
-CONST_DATA s32 gRumblePattern6[] =  {2, 2, 1, -1}; //pattern 6
-CONST_DATA s32 gRumblePattern7[] =  {2, 2, 2, 1, -1}; //pattern 7
-CONST_DATA s32 gRumblePattern8[] =  {2, 2, 2, 2, 1, -1}; //pattern 8
-CONST_DATA s32 gRumblePattern9[] =  {2, 2, 2, 2, 2, 1, -1}; //pattern 9
-CONST_DATA s32 gRumblePattern10[] =  {1, 1, 2, 2, 2, 2, 1, -1}; //pattern 10
-CONST_DATA s32 gRumblePattern11[] =  {2, 2, -10, 2, -1}; //pattern 11
-CONST_DATA s32 gRumblePattern12[] =  {2, 2, 1, 1, -3, 4, -1}; //pattern 12
-CONST_DATA s32 gRumblePattern13[] =  {2, 2, -5, 2, -1}; //pattern 13
-CONST_DATA s32 gRumblePattern14[] =  {2, 2, 1, -11, 3, -1}; //pattern 14
+CONST_DATA s32 gRumblePattern0[] =  {2, 1, -1};
+CONST_DATA s32 gRumblePattern1[] =  {2, 0, -1};
+CONST_DATA s32 gRumblePattern2[] =  {2, 2, 1, -1};
+CONST_DATA s32 gRumblePattern3[] =  {2, 2, 0, -1};
+CONST_DATA s32 gRumblePattern4[] =  {2, 1, -21, 2, -1};
+CONST_DATA s32 gRumblePattern5[] =  {2, 2, 1, 0, -11, 4, -1};
+CONST_DATA s32 gRumblePattern6[] =  {2, 2, 1, -1};
+CONST_DATA s32 gRumblePattern7[] =  {2, 2, 2, 1, -1};
+CONST_DATA s32 gRumblePattern8[] =  {2, 2, 2, 2, 1, -1};
+CONST_DATA s32 gRumblePattern9[] =  {2, 2, 2, 2, 2, 1, -1};
+CONST_DATA s32 gRumblePattern10[] =  {1, 1, 2, 2, 2, 2, 1, -1};
+CONST_DATA s32 gRumblePattern11[] =  {2, 2, -10, 2, -1};
+CONST_DATA s32 gRumblePattern12[] =  {2, 2, 1, 1, -3, 4, -1};
+CONST_DATA s32 gRumblePattern13[] =  {2, 2, -5, 2, -1};
+CONST_DATA s32 gRumblePattern14[] =  {2, 2, 1, -11, 3, -1};
 
 CONST_DATA s32 *gRumblePatterns[] =
 {

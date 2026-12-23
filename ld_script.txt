@@ -130,6 +130,7 @@ SECTIONS
         . = ALIGN(4); src/data.o(.rodata)
 
         /* .data */
+        . = ALIGN(4); src/main.o(.data)
         . = ALIGN(4); src/_data.o(.data)
         . = ALIGN(4); data/rom_2.o(.data)
     }=0xFF
