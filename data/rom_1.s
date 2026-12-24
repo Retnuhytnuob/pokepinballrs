@@ -208,7 +208,7 @@ gDebugAsciiFont:: @ 0x081A6BE4
 gKyogreWaterAnimFrame_Pals:: @ 0x081B0DE4
 	.incbin "graphics/stage/kyogre/water_anim_frames.gbapal"
 
-.include "data/graphics/framesets/pokeball_capture_frames.inc"
+.include "data/graphics/oam/pokeball_capture_frames.inc"
 
 .include "data/graphics/board_palettes.inc"
 
