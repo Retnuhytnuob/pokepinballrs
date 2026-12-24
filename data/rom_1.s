@@ -153,8 +153,8 @@ gPinballGameStateFuncs:: @ 0x08137E04
 	.4byte PinballGame_State2_4ABC8 @ called once on game over (losing all balls)
 	.4byte PinballGame_State3_4B20C @ called once after game over?
 
-.include"data/ball/ball_palettes.inc"
-.include"data/ball/catch_cutscene_open_ball.inc"
+.include"data/board/shared/ball/ball_palettes.inc"
+.include"data/board/shared/ball/catch_cutscene_open_ball.inc"
 
 
 gDusclopsBonusClear_Gfx:: @ 0x08138834
@@ -191,12 +191,12 @@ gEvolutionCutsceneTilesGfx:: @ 0x08158284
 gBoardActionObj_Pals:: @ 0x0815A6A4
 	.incbin "graphics/stage/main/board_action_obj.gbapal"
 
-.include "data/graphics/board_pickups.inc"
+.include "data/board/shared/mode_evo/board_pickups.inc"
 
 
 gFlipperCollisionData:: @ 0x0816C3E4
 @ Flipper data has 13 sets of 96*96 u16 data (2 unused at the end)
-	.incbin "data/board_data/collision/flipper_collision_all_96x96.bin"
+	.incbin "data/board/shared/collision/flipper_collision_all_96x96.bin"
 
 gDebugAsciiFont:: @ 0x081A6BE4
 @ 8x8 font, one tile per character.
@@ -208,28 +208,28 @@ gDebugAsciiFont:: @ 0x081A6BE4
 gKyogreWaterAnimFrame_Pals:: @ 0x081B0DE4
 	.incbin "graphics/stage/kyogre/water_anim_frames.gbapal"
 
-.include "data/graphics/oam/pokeball_capture_frames.inc"
+.include "data/board/shared/mode_catch/oam/pokeball_capture_frames.inc"
 
-.include "data/graphics/board_palettes.inc"
+.include "data/board/board_palettes.inc"
 
-.include "data/graphics/evo_mart_background.inc"
+.include "data/board/shared/evo_shop/evo_mart_background.inc"
 
-.include "data/graphics/travel_painter.inc"
+.include "data/board/shared/mode_travel/travel_painter.inc"
 
 gTimer_Default_Pal:: @ 0x081C0064
 	.incbin "graphics/stage/main/default_timer.gbapal"
 
-.include "data/areas/area_palettes.inc"
+.include "data/board/shared/areas/area_palettes.inc"
 
-.include "data/slots/slot_palettes.inc"
-.include "data/board_data/ruby_board.inc"
-.include "data/board_data/sapphire_board.inc"
-.include "data/board_data/dusclops_board.inc"
-.include "data/board_data/kecleon_board.inc"
-.include "data/board_data/kyogre_board.inc"
-.include "data/board_data/groudon_board.inc"
-.include "data/board_data/rayquaza_board.inc"
-.include "data/board_data/spheal_board.inc"
+.include "data/board/shared/mode_slots//slot_palettes.inc"
+.include "data/board/ruby/ruby_board.inc"
+.include "data/board/sapphire/sapphire_board.inc"
+.include "data/board/dusclops/dusclops_board.inc"
+.include "data/board/kecleon/kecleon_board.inc"
+.include "data/board/kyogre/kyogre_board.inc"
+.include "data/board/groudon/groudon_board.inc"
+.include "data/board/rayquaza/rayquaza_board.inc"
+.include "data/board/spheal/spheal_board.inc"
 
 gPichuKickbackFx_Gfx:: @ 0x08395A4C
 	.incbin "graphics/stage/main/pichu_saver_kickback.4bpp"
@@ -240,11 +240,11 @@ gPikachuKickbackFx_Gfx:: @ 0x08397E6C
 	.space 0x20
 
 gCatchTargetCollisionBitmap:: @ 0x0839A28C
-	.incbin "data/board_data/collision/catch_target_collision_48x48_typeless.bin"
+	.incbin "data/board/shared/collision/catch_target_collision_48x48_typeless.bin"
 
 .include "data/pokemon/mon_portraits_pals.inc"
 
-.include "data/graphics/catch_mode_fx.inc"
+.include "data/board/shared/mode_catch/catch_mode_fx.inc"
 
 gAerodactlyFlight_Gfx:: @ 0x083A704C
 	.incbin "graphics/stage/ruby/aerodactyl_flight.4bpp"
@@ -271,10 +271,10 @@ gBoardHudTiles_A:: @ 0x083A8ACC
 	.incbin "graphics/stage/main/board_hud_tiles_a.4bpp"
 	.space 0x20
 
-.include "data/slots/slot_graphics.inc"
+.include "data/board/shared/mode_slots//slot_graphics.inc"
 
-.include "data/ball/ball_rotation_graphics.inc"
-.include "data/ball/ball_fx_graphics.inc"
+.include "data/board/shared/ball/ball_rotation_graphics.inc"
+.include "data/board/shared/ball/ball_fx_graphics.inc"
 
 
 gSpoinkEntity_Gfx:: @ 0x083C076C
@@ -305,7 +305,7 @@ gChinchouBumper_Gfx:: @ 0x083C806C
 
 .include "data/pokemon/mon_hatch_sprites.inc"
 
-.include "data/graphics/evo_item_rotation.inc"
+.include "data/board/shared/mode_evo/evo_item_rotation.inc"
 
 gFlipper_Gfx:: @ 0x083FE44C
 	.incbin "graphics/stage/main/flipper_frames.4bpp"
@@ -406,7 +406,7 @@ gRubyTravelVolbeat_Gfx:: @ 0x08483D8C
 gSapphireTravelIllumise_Gfx:: @ 0x08488A0C
 	.incbin "graphics/stage/sapphire/travel_illumise.4bpp"
 
-.include "data/areas/area_portraits.inc"
+.include "data/board/shared/areas/area_portraits.inc"
 
 @ Includes the rope tiles, totodile, and egg
 gTotodileEggDelivery_Gfx:: @ 0x0848FD8C
